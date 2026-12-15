@@ -7707,4 +7707,19 @@
     "screenshot": "screenshot.png",
     "modes": ["dark"]
   }
+,
+  {
+    "name": "LinenDarker",
+    "author": "liuziddd",
+    "repo": "liuziddd/obsidian-linendarker",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "FactoryBetter",
+    "author": "liuziddd",
+    "repo": "liuziddd/obsidian-factorybetter",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  }
 ]
